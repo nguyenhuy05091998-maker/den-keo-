@@ -1,0 +1,49 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+.lantern {
+    width: 300px;
+    height: 300px;
+    margin: 50px auto;
+    perspective: 1000px;
+}
+
+.ring {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: spin 8s linear infinite;
+}
+
+.ring img {
+    position: absolute;
+    width: 180px;
+    height: 120px;
+    left: 60px;
+    top: 90px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    cursor: pointer;
+}
+
+/* Vị trí 6 mặt */
+.ring img:nth-child(1) { transform: rotateY(0deg) translateZ(220px); }
+.ring img:nth-child(2) { transform: rotateY(60deg) translateZ(220px); }
+.ring img:nth-child(3) { transform: rotateY(120deg) translateZ(220px); }
+.ring img:nth-child(4) { transform: rotateY(180deg) translateZ(220px); }
+.ring img:nth-child(5) { transform: rotateY(240deg) translateZ(220px); }
+.ring img:nth-child(6) { transform: rotateY(300deg) translateZ(220px); }
+
+@keyframes spin {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
